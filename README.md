@@ -1,11 +1,11 @@
-# 🔒 VaultGuard
+# VaultGuard
 ### AI-Powered Fraud Detection & Transaction Narrative Generation
 
 > A real-time fraud detection dashboard that uses Generative AI to detect suspicious financial transactions and automatically generate Suspicious Activity Reports (SARs).
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -30,22 +30,22 @@ The system simulates a live transaction monitoring pipeline where:
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
-| 📊 Analytics Overview | Live stats — total transactions, fraud rate, flagged alerts, amount monitored |
-| 🔴 Live Transaction Feed | Auto-refreshing table of simulated transactions with color-coded risk scores |
-| 🚨 Fraud Alerts Panel | Dedicated panel showing only flagged transactions with fraud reason tags |
-| 🤖 SAR Generator | Click any flagged transaction to generate a formal SAR report using Groq LLM |
-| 📈 Charts | Bar chart (transactions by hour) + Pie chart (fraud type distribution) |
-| 🔔 Toast Notifications | Real-time alerts when new suspicious transactions are detected |
-| 🔍 Filter & Search | Filter transactions by risk level — All / Safe / Medium / High |
-| 📄 Download SAR | Export generated SAR reports as PDF |
+| Analytics Overview | Live stats — total transactions, fraud rate, flagged alerts, amount monitored |
+| Live Transaction Feed | Auto-refreshing table of simulated transactions with color-coded risk scores |
+| Fraud Alerts Panel | Dedicated panel showing only flagged transactions with fraud reason tags |
+| SAR Generator | Click any flagged transaction to generate a formal SAR report using Groq LLM |
+| Charts | Bar chart (transactions by hour) + Pie chart (fraud type distribution) |
+| Toast Notifications | Real-time alerts when new suspicious transactions are detected |
+| Filter & Search | Filter transactions by risk level — All / Safe / Medium / High |
+| Download SAR | Export generated SAR reports as PDF |
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Frontend**
 - React 18 (Vite)
@@ -62,7 +62,7 @@ The system simulates a live transaction monitoring pipeline where:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 vaultguard/
@@ -86,7 +86,7 @@ vaultguard/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -135,7 +135,7 @@ Visit **http://localhost:5173** in your browser.
 
 ---
 
-## 🔑 Environment Variables
+## Environment Variables
 
 | Variable | Description | Where to get it |
 |---|---|---|
@@ -143,7 +143,7 @@ Visit **http://localhost:5173** in your browser.
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -204,7 +204,7 @@ Analyst downloads PDF report
 
 ---
 
-## 👥 Team
+## Team
 
 | Name | Roll No |
 |---|---|
